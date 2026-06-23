@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="appConversor" mvid="f593f1b4824b4546b4ac387fce073b0e">
+  <java-to-managed>
+    <entry java-name="crc64b6e02bed8dded561/MainActivity" managed-name="appConversor.MainActivity, appConversor" managed-type-token-id="33554441" />
+    <entry java-name="crc64b6e02bed8dded561/MainApplication" managed-name="appConversor.MainApplication, appConversor" managed-type-token-id="33554442" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc64b6e02bed8dded561/MainActivity" managed-name="appConversor.MainActivity, appConversor" managed-type-token-id="33554441" />
+    <entry java-name="crc64b6e02bed8dded561/MainApplication" managed-name="appConversor.MainApplication, appConversor" managed-type-token-id="33554442" />
+  </managed-to-java>
+</api>

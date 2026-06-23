@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="appConversor.MainPage"
+    BackgroundColor="#0F172A"
+    Shell.NavBarIsVisible="False">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="25,50,25,25"
+            Spacing="20">
+
+            <!-- Título -->
+            <Label
+                Text="💱"
+                FontSize="60"
+                HorizontalOptions="Center"
+                TextColor="White" />
+
+            <Label
+                Text="Conversor de Moedas"
+                FontSize="28"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+                TextColor="White" />
+
+            <Label
+                Text="Conversões em tempo real"
+                FontSize="14"
+                HorizontalOptions="Center"
+                TextColor="#94A3B8" />
+
+            <!-- Card Principal -->
+            <Frame
+                BackgroundColor="#1E293B"
+                CornerRadius="25"
+                Padding="20"
+                HasShadow="True">
+
+                <VerticalStackLayout Spacing="18">
+
+                    <!-- Valor -->
+                    <Label
+                        Text="Valor"
+                        TextColor="#CBD5E1"
+                        FontAttributes="Bold" />
+
+                    <Entry
+                        x:Name="txtValor"
+                        Placeholder="Digite o valor"
+                        Keyboard="Numeric"
+                        FontSize="18"
+                        TextColor="White"
+                        PlaceholderColor="#94A3B8"
+                        BackgroundColor="#334155" />
+
+                    <!-- Origem -->
+                    <Label
+                        Text="Moeda de origem"
+                        TextColor="#CBD5E1"
+                        FontAttributes="Bold" />
+
+                    <Picker
+                        x:Name="pickerMoedaOrigem"
+                        Title="Selecione"
+                        BackgroundColor="#334155"
+                        TextColor="White">
+
+                        <Picker.ItemsSource>
+                            <x:Array Type="{x:Type x:String}">
+                                <x:String>Real</x:String>
+                                <x:String>Dólar</x:String>
+                                <x:String>Euro</x:String>
+                                <x:String>Libra</x:String>
+                                <x:String>Iene</x:String>
+                                <x:String>BTC</x:String>
+                            </x:Array>
+                        </Picker.ItemsSource>
+
+                    </Picker>
+
+                    <!-- Destino -->
+                    <Label
+                        Text="Moeda de destino"
+                        TextColor="#CBD5E1"
+                        FontAttributes="Bold" />
+
+                    <Picker
+                        x:Name="pickerMoedaDestino"
+                        Title="Selecione"
+                        BackgroundColor="#334155"
+                        TextColor="White">
+
+                        <Picker.ItemsSource>
+                            <x:Array Type="{x:Type x:String}">
+                                <x:String>Real</x:String>
+                                <x:String>Dólar</x:String>
+                                <x:String>Euro</x:String>
+                                <x:String>Libra</x:String>
+                                <x:String>Iene</x:String>
+                                <x:String>BTC</x:String>
+                            </x:Array>
+                        </Picker.ItemsSource>
+
+                    </Picker>
+
+                    <!-- Botão -->
+                    <Button
+                        Text="Converter"
+                        Clicked="OnConverterClicked"
+                        HeightRequest="55"
+                        CornerRadius="15"
+                        FontSize="18"
+                        FontAttributes="Bold"
+                        TextColor="White"
+                        BackgroundColor="#7C3AED" />
+
+                </VerticalStackLayout>
+
+            </Frame>
+
+            <!-- Resultado -->
+            <Frame
+                BackgroundColor="#111827"
+                CornerRadius="20"
+                Padding="20">
+
+                <VerticalStackLayout>
+
+                    <Label
+                        Text="Resultado"
+                        HorizontalOptions="Center"
+                        FontSize="14"
+                        TextColor="#94A3B8" />
+
+                    <Label
+                        x:Name="lblResultado"
+                        Text=""
+                        FontSize="32"
+                        FontAttributes="Bold"
+                        HorizontalOptions="Center"
+                        TextColor="#22C55E" />
+
+                </VerticalStackLayout>
+
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
